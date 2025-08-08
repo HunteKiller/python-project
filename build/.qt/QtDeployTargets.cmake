@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_SLAUCalc_FILE /workspace/build/SLAUCalc)
+set(__QT_DEPLOY_TARGET_SLAUCalc_TYPE EXECUTABLE)
